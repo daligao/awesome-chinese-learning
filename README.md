@@ -68,6 +68,7 @@ If you have suggestions please feel free to submit an issue or a pull request :)
   * [Pinyin Converter](#pinyin-converter)
   * [Chinese Antonyms Matching Game](#chinese-antonyms-matching-game--反义词连连看)
   * [Mandarin Flashcards — HSK 1–3](#mandarin-flashcards--hsk-13)
+  * [HSKBase — HSK 2.0 & 3.0 Practice Tests and Study Tools](#hskbase--hsk-20--30-practice-tests-and-study-tools)
   * [Chinese Measure Words Game](#chinese-measure-words-game--量词分类练习)
 * [Resource guides](#resource-guides)
 <!-- End of the table of content --> 
@@ -319,6 +320,10 @@ A browser-based vocabulary game with 380 opposite-word pairs (反义词) across 
 ### Mandarin Flashcards — HSK 1–3
 Browser flashcard tool with 400 HSK words (HSK 1–3), pinyin, English meanings, and example sentences. Includes Anki export.
 - [ordinarymantrying.com/tools/mandarin-flashcards.html](https://ordinarymantrying.com/tools/mandarin-flashcards.html)
+
+### HSKBase — HSK 2.0 & 3.0 Practice Tests and Study Tools
+Browser-based Mandarin exam prep covering both HSK 2.0 and HSK 3.0 (Levels 1–9). Includes 11 free HSK 3.0 written and speaking samples, 6 free HSK 2.0 practice papers with original exam audio, a Chinese text HSK level checker, an HSK 2.0 vs 3.0 vocabulary comparison tool, an Anki word extractor, and stroke-order practice for 9,500+ characters (no login required for core tests and tools; optional Pro plans for additional mock tests and PDFs).
+- [HSKBase Free Sample Tests & Tools](https://hskbase.com/tests/sample-papers/)
 
 ### Chinese Measure Words Game — 量词分类练习
 A browser-based sorting game for learning measure words (量词). Each level presents 8 nouns — sort them into the 4 correct measure word buckets. 8 progressive levels from everyday counters (个·只·张·条) to rare literary measure words (峰·株·艘). Wrong guess shakes the tile; all 8 correct to advance. Pinyin + English hints on every noun.
